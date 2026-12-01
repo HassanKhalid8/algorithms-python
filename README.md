@@ -33,4 +33,4 @@ dijkstra({"a": {"b": 4, "c": 1}, "c": {"b": 2}}, "a")
 python -m unittest discover -s tests -v
 ```
 
-Requires Python 3.9+.
+Requires Python 3.10+.
