@@ -17,6 +17,7 @@ Clean, tested implementations of classic algorithms and data structures in pure 
 | `algorithms/number_theory.py` | gcd/lcm, extended Euclid, modular inverse, fast modular exponentiation, primality, sieve, prime factorisation, Euler's totient |
 | `algorithms/backtracking.py` | permutations, subsets, combination sum, N-Queens, sudoku solver, word search |
 | `algorithms/greedy.py` | activity selection, fractional knapsack, interval merging, minimum platforms, jump game, Huffman coding |
+| `algorithms/bit_manipulation.py` | Kernighan bit count, power-of-two check, single number (XOR), reverse bits, Gray code, bitmask subsets, addition without + |
 
 ## Usage
 
