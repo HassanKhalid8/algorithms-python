@@ -20,6 +20,7 @@ Clean, tested implementations of classic algorithms and data structures in pure 
 | `algorithms/bit_manipulation.py` | Kernighan bit count, power-of-two check, single number (XOR), reverse bits, Gray code, bitmask subsets, addition without + |
 | `algorithms/range_queries.py` | prefix sums, Fenwick tree, segment tree (any associative op), sparse table range-min |
 | `algorithms/matrix.py` | multiply, transpose, fast matrix power, O(log n) Fibonacci, rotate, spiral order, exact determinant, sorted-matrix search |
+| `algorithms/geometry.py` | orientation, segment intersection, convex hull (monotone chain), shoelace area, point in polygon, closest pair |
 
 ## Usage
 
