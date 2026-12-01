@@ -15,6 +15,7 @@ Clean, tested implementations of classic algorithms and data structures in pure 
 | `algorithms/dynamic_programming.py` | fibonacci, knapsack, LCS, LIS, edit distance, coin change, max subarray (Kadane) |
 | `algorithms/strings.py` | palindrome, anagram, KMP, Rabin-Karp, run-length encoding, longest palindromic substring |
 | `algorithms/number_theory.py` | gcd/lcm, extended Euclid, modular inverse, fast modular exponentiation, primality, sieve, prime factorisation, Euler's totient |
+| `algorithms/backtracking.py` | permutations, subsets, combination sum, N-Queens, sudoku solver, word search |
 
 ## Usage
 
